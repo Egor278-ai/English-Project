@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07172c">
+    <title>Wilfredo León | Volleyball Star</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <div class="model-overlay" id="modelOverlay">
+        <div class="model-window">
+
+            <div class="model-header">
+                <div>
+                    <span>INTERACTIVE PLAYER MODEL</span>
+                    <h2>WILFREDO <strong>LEÓN</strong></h2>
+                </div>
+
+                <button id="closeModel" class="model-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="model-tabs">
+                <button class="model-tab active" data-mode="3d">3D VIEW</button>
+                <button class="model-tab" data-mode="2d">2D VIEW</button>
+            </div>
+
+            <div class="model-canvas" id="modelCanvas">
+                <div class="model-loading" id="modelLoading">
+                    <i class="fa-solid fa-volleyball"></i>
+                    <p>Preparing player model...</p>
+                </div>
+            </div>
+
+            <div class="model-footer">
+                <i class="fa-solid fa-computer-mouse"></i>
+                DRAG TO ROTATE
+                <span>•</span>
+                SCROLL TO ZOOM
+            </div>
+
+        </div>
+    </div>
+
+    <div class="background-ball ball-one"></div>
+    <div class="background-ball ball-two"></div>
+    <div class="court-lines"></div>
+
+    <header class="header">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">
+                <i class="fa-solid fa-volleyball"></i>
+            </span>
+
+            <span>VOLLEY<span class="logo-highlight">STAR</span></span>
+        </a>
+
+        <div class="header-tag">
+            <span class="live-dot"></span>
+            SPORTS LEGENDS
+        </div>
+
+    </header>
+
+    <main class="hero">
+
+        <section class="player-section">
+
+            <div class="image-label">
+                <i class="fa-solid fa-star"></i>
+                VOLLEYBALL CHAMPION
+            </div>
+
+            <div class="player-image-frame">
+
+                <img src="https://cdn.shopify.com/s/files/1/0574/0406/3925/files/leon_prf_test_500x.jpg?v=1680585777"
+                    alt="Wilfredo León holding a volleyball" class="player-image" id="playerImage">
+
+                <div class="image-number">09</div>
+
+                <div class="image-caption">
+                    <span>THE POWER OF</span>
+                    <strong>VOLLEYBALL</strong>
+                </div>
+
+            </div>
+
+            <div class="image-bottom-info">
+                <span>
+                    <i class="fa-solid fa-location-dot"></i>
+                    CUBA / POLAND
+                </span>
+
+                <span>
+                    <i class="fa-solid fa-volleyball"></i>
+                    OUTSIDE HITTER
+                </span>
+            </div>
+
+        </section>
+
+        <section class="content-section">
+
+            <div class="top-label">
+                <span class="label-line"></span>
+                <span>THE WORLD OF VOLLEYBALL</span>
+            </div>
+
+            <h1>
+                WILFREDO
+                <span>LEÓN</span>
+            </h1>
+
+            <p class="subtitle">A STAR ON THE VOLLEYBALL COURT</p>
+
+            <p class="intro">
+                Wilfredo León is a famous professional volleyball player.
+                He is known for his powerful serves, amazing jumps and
+                incredible talent.
+            </p>
+
+            <div class="info-grid">
+
+                <article class="info-card clickable-card" data-panel="born">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-calendar-days"></i>
+                    </div>
+
+                    <div>
+                        <span class="card-label">BORN</span>
+                        <h3>31 July 1993</h3>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right card-arrow"></i>
+                </article>
+
+                <article class="info-card clickable-card" data-panel="birthplace">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-earth-americas"></i>
+                    </div>
+
+                    <div>
+                        <span class="card-label">BIRTHPLACE</span>
+                        <h3>Santiago de Cuba</h3>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right card-arrow"></i>
+                </article>
+
+                <article class="info-card clickable-card" data-panel="national">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-flag"></i>
+                    </div>
+
+                    <div>
+                        <span class="card-label">NATIONAL TEAM</span>
+                        <h3>Poland</h3>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right card-arrow"></i>
+                </article>
+
+                <article class="info-card clickable-card" data-panel="position">
+                    <div class="card-icon">
+                        <i class="fa-solid fa-person-running"></i>
+                    </div>
+
+                    <div>
+                        <span class="card-label">POSITION</span>
+                        <h3>Outside Hitter</h3>
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right card-arrow"></i>
+                </article>
+
+            </div>
+
+            <div class="panel-overlay" id="panelOverlay">
+
+                <div class="information-panel" id="informationPanel">
+
+                    <button class="panel-close" id="panelClose" aria-label="Close panel">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+
+                    <div class="panel-icon" id="panelIcon">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <span class="panel-label">PLAYER INFORMATION</span>
+
+                    <h2 id="panelTitle">Information</h2>
+
+                    <div class="panel-divider"></div>
+
+                    <p id="panelDescription"></p>
+
+                </div>
+
+            </div>
+
+            <div class="story-section">
+
+                <h2>
+                    <i class="fa-solid fa-book-open"></i>
+                    HIS STORY
+                </h2>
+
+                <p>
+                    Wilfredo León was born in Santiago de Cuba.
+                    He started playing volleyball at a young age and
+                    showed great talent. At only 14 years old, he made
+                    his debut for the Cuban national team.
+                </p>
+
+                <p>
+                    In 2019, he started playing for the Polish national
+                    team. During his career, he has played for important
+                    volleyball clubs and won many major competitions.
+                </p>
+
+            </div>
+
+            <div class="achievements">
+
+                <h2>
+                    <i class="fa-solid fa-trophy"></i>
+                    ACHIEVEMENTS
+                </h2>
+
+                <div class="achievement-item">
+                    <i class="fa-solid fa-medal"></i>
+                    <span>Four CEV Champions League titles with Zenit Kazan.</span>
+                </div>
+
+                <div class="achievement-item">
+                    <i class="fa-solid fa-medal"></i>
+                    <span>Silver medal at the 2024 Olympic Games with Poland.</span>
+                </div>
+
+                <div class="achievement-item">
+                    <i class="fa-solid fa-medal"></i>
+                    <span>MVP of the 2023 European Championship.</span>
+                </div>
+
+            </div>
+
+            <div class="quote">
+                <i class="fa-solid fa-quote-left"></i>
+
+                <p>“Great achievements come from hard work and determination.”</p>
+
+                <span>— A lesson from sport</span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-left">
+
+            <div class="footer-logo">
+                VOLLEY<span>STAR</span>
+            </div>
+
+            <span class="footer-copyright">
+                © 2026 VOLLEY STAR. All rights reserved.
+            </span>
+
+        </div>
+
+        <div class="footer-right">
+
+            <button class="footer-about-btn" id="footerAboutBtn">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>ABOUT</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </button>
+
+            <button class="footer-exit-btn" id="footerExitBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                <span>EXIT</span>
+            </button>
+
+        </div>
+
+    </footer>
+
+    <div class="footer-about-overlay" id="footerAboutOverlay">
+
+        <div class="footer-about-panel">
+
+            <button class="footer-about-close" id="footerAboutClose">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="footer-about-icon">
+                <i class="fa-solid fa-volleyball"></i>
+            </div>
+
+            <span class="footer-about-label">ABOUT THE PROJECT</span>
+
+            <h2>VOLLEY<span>STAR</span></h2>
+
+            <div class="footer-about-divider"></div>
+
+            <div class="footer-about-info">
+                <h3>
+                    <i class="fa-solid fa-user"></i>
+                    Created by
+                </h3>
+                <p>Dimov Egor Slavic</p>
+            </div>
+
+            <div class="footer-about-info">
+                <h3>
+                    <i class="fa-solid fa-book"></i>
+                    About the Project
+                </h3>
+
+                <p>
+                    This project was created at the teacher's request
+                    as part of an educational assignment.
+                </p>
+            </div>
+
+            <div class="footer-about-bottom">
+                MADE WITH PASSION FOR VOLLEYBALL
+            </div>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>
